@@ -1,0 +1,26 @@
+{
+  "Central Parking": {
+    "location": "Downtown Lyon",
+    "availableSpaces": 25
+  },
+  "Mall Parking": {
+    "location": "Shopping District",
+    "availableSpaces": 8
+  },
+  "Centr Parking": {
+    "location": "Downtown Lyon",
+    "availableSpaces": 25
+  },
+  "Ma Parking": {
+    "location": "Shopping District",
+    "availableSpaces": 8
+  },
+  "Cen Parking": {
+    "location": "Downtown Lyon",
+    "availableSpaces": 25
+  },
+  "Mall Paking": {
+    "location": "Shopping District",
+    "availableSpaces": 8
+  }
+}

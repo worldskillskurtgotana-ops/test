@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "title": "Food Festival",
+      "date": "2026-06-01",
+      "image": "/images/event1.jpg"
+    },
+    {
+      "title": "Music Night",
+      "date": "2026-06-05",
+      "image": "/images/event2.jpg"
+    }
+  ]
+}

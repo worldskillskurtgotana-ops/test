@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lyon City Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay">
+      <h1>Lyon City Explorer</h1>
+      <p>Weather updates, carpark availability, and local events in one web app.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="section-title">
+        <h2>Weather Forecast</h2>
+        <button onclick="loadWeather()">Refresh</button>
+      </div>
+      <div id="weather" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>Carpark Availability</h2>
+        <button onclick="loadCarparks()">Refresh</button>
+      </div>
+      <input type="text" id="search" placeholder="Search carpark..." />
+      <div id="carparks" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>Upcoming Events</h2>
+        <button onclick="loadEvents()">Refresh</button>
+      </div>
+
+      <div class="filters">
+        <input type="date" id="startDate">
+        <input type="date" id="endDate">
+        <button onclick="filterEvents()">Filter</button>
+      </div>
+
+      <div id="events" class="events-grid"></div>
+
+      <div class="pagination">
+        <button onclick="prevPage()">Previous</button>
+        <span id="pageNumber">1</span>
+        <button onclick="nextPage()">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

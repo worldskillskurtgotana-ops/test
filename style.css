@@ -1,0 +1,161 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f6f9;
+  color:#222;
+}
+
+.hero{
+  background:linear-gradient(135deg,#1e3c72,#2a5298);
+  height:260px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+}
+
+.overlay h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.overlay p{
+  font-size:1.1rem;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  padding:30px 0;
+}
+
+.card{
+  background:white;
+  border-radius:16px;
+  padding:25px;
+  margin-bottom:30px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.section-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.section-title button,
+.filters button,
+.pagination button{
+  background:#2a5298;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.section-title button:hover,
+.filters button:hover,
+.pagination button:hover{
+  opacity:0.9;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+
+.weather-card,
+.carpark-card{
+  background:#f8f9fc;
+  border-radius:14px;
+  padding:18px;
+  border:1px solid #e3e8f0;
+}
+
+.weather-card h3,
+.carpark-card h3{
+  margin-bottom:10px;
+}
+
+.available{
+  color:green;
+  font-weight:bold;
+}
+
+.low{
+  color:#d9534f;
+  font-weight:bold;
+}
+
+#search{
+  width:100%;
+  padding:12px;
+  margin-bottom:20px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.events-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.event-card{
+  overflow:hidden;
+  border-radius:14px;
+  background:#fafafa;
+  border:1px solid #ddd;
+}
+
+.event-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.event-content{
+  padding:16px;
+}
+
+.event-content h3{
+  margin-bottom:10px;
+}
+
+.filters{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+}
+
+.filters input{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.pagination{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:16px;
+  margin-top:20px;
+}
+
+@media(max-width:768px){
+  .overlay h1{
+    font-size:2rem;
+  }
+}

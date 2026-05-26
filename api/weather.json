@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-05-27",
+    "status": "Sunny",
+    "lower_temperature": 24,
+    "upper_temperature": 32
+  },
+  {
+    "date": "2026-05-28",
+    "status": "Cloudy",
+    "lower_temperature": 23,
+    "upper_temperature": 30
+  }
+]
